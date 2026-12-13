@@ -22,7 +22,7 @@ motto:     "I turn coffee into code, and scrambled cubes into solved ones."
 
 ```yaml
 building:   Scalable software @ Calcey
-leveling_up: System Design, DevOps Principles & Machine Learning
+leveling_up: System Design, DevOps Principles & Advanced AI
 exploring:  Machine Learning, one experiment at a time
 off_clock:  Speedcubing, chasing a faster solve
 ```
