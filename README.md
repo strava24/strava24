@@ -60,6 +60,10 @@ tools/          Git  Linux  Postman  Swagger/OpenAPI  Maven  Colima
 [![Profile Views](https://komarev.com/ghpvc/?username=strava24&label=Profile%20views&color=00ff9c&labelColor=0D1117&style=flat)](https://github.com/strava24)
 [![GitHub followers](https://img.shields.io/github/followers/strava24?style=flat&color=00ff9c&labelColor=0D1117)](https://github.com/strava24)
 
+<br>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=strava24&layout=compact&langs_count=8&title_color=00ff9c&text_color=c9d1d9&bg_color=0D1117&hide_border=true&custom_title=most%20used%20stack" alt="Most used languages" />
+
 </div>
 
 ---
