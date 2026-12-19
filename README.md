@@ -23,7 +23,8 @@ motto:     "I turn coffee into code, and scrambled cubes into solved ones."
 ```yaml
 building:   Scalable software @ Calcey
 leveling_up: System Design, DevOps Principles & Advanced AI
-exploring:  Machine Learning, one experiment at a time
+exploring:  LLMs, RAG pipelines & vector databases
+learned:    How LLMs work, embeddings, chunking, retrieval & grounded generation
 off_clock:  Speedcubing, chasing a faster solve
 ```
 
@@ -33,21 +34,27 @@ off_clock:  Speedcubing, chasing a faster solve
 
 ```bash
 languages/      Java  JavaScript  TypeScript  Python
-backend/        Spring Boot  Spring Security  Node.js  Express.js
-                Frappe/ERPNext  Apache Kafka  Protobuf  Keycloak
+backend/        Spring Boot  Spring Security  Node.js  Express.js  FastAPI
+                Frappe/ERPNext  Apache Kafka  Protobuf  Keycloak  Inngest
 frontend/       React  Angular  Vue.js  Android  Tailwind CSS  Figma
 ml-ai/          scikit-learn  TensorFlow  Keras  NumPy  Pandas
                 Jupyter  MLflow
+llm-rag/        LangChain  LlamaIndex  Gemini  Sentence Transformers  Streamlit
+nlp/            NLTK  Gensim (Word2Vec)  Bag of Words  LSTM
+vector-dbs/     Qdrant  ChromaDB  FAISS
 databases/      PostgreSQL  MariaDB  MySQL  MongoDB  Redis  InfluxDB
 devops/         Docker  Docker Compose  GitHub Actions
 cloud/          AWS  Google Cloud
 monitoring/     Prometheus  Grafana
-tools/          Git  Linux  Postman  Swagger/OpenAPI  Maven  Colima
+tools/          Git  Linux  Postman  Swagger/OpenAPI  Maven  Colima  uv
 ```
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,python,spring,nodejs,express,firebase,tensorflow,sklearn,react,angular,vue,androidstudio,tailwind,figma,mongodb,mysql,postgres,redis,kafka,docker,githubactions,aws,gcp,prometheus,grafana,git,linux,postman&perline=10" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,python,spring,nodejs,express,fastapi,firebase,tensorflow,sklearn,react,angular,vue,androidstudio,tailwind,figma,mongodb,mysql,postgres,redis,kafka,docker,githubactions,aws,gcp,prometheus,grafana,git,linux&perline=10" alt="Tech stack" />
+<br>
+<img src="https://skillicons.dev/icons?i=postman" alt="Postman" />
+<img src="assets/qdrant.svg" width="48" height="48" alt="Qdrant" />
 
 </div>
 
